@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "otto",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Explore wellness trends, activities and journals, and log workouts with permission.",
   "author": {
     "name": "Dario Varotto",
@@ -22,7 +22,7 @@
         "shortDescription": "Track wellness and workouts",
         "longDescription": "Talk with Otto about how you’ve been feeling and what’s been happening in your day-to-day life. Otto draws on your wellness stats, activities, journal entries, check-ins and check-ups to help you spot patterns in your sleep, eating habits and energy levels. Try asking, “What did I do differently on the days I felt most rested?”",
         "developerName": "Dario Varotto",
-        "category": "Productivity",
+        "category": "Healthcare",
         "capabilities": [
           "Review wellness trends",
           "Find journal entries",
@@ -93,7 +93,7 @@
         "commerce": false
       },
       "publication": {
-        "release_notes": "Updated the five review scenarios to use the December 2026 sample records. All five can be repeated with read-only access."
+        "release_notes": "Explore your sleep, activities and journal together, spot patterns in your daily routine and plan workouts with Otto."
       }
     }
   }
