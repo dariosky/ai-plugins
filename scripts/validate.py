@@ -90,6 +90,12 @@ def validate_plugin(root):
         ("developerName", 80),
     ):
         check(0 < len(ui[field]) <= limit, f"{name} {field} limit")
+    # The portable schema treats com.openai as opaque. Check the titles used
+    # by this marketplace against a reviewed subset of dashboard categories.
+    check(
+        ui["category"] in {"Productivity", "Finance"},
+        f"{name}: verify the exact OpenAI dashboard category before adding it",
+    )
     prompts = ui["defaultPrompt"]
     check(
         0 < len(set(prompts)) == len(prompts) <= 3

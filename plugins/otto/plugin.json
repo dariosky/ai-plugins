@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "otto",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Explore wellness trends, activities and journals, and log workouts with permission.",
   "author": {
     "name": "Dario Varotto",
@@ -22,7 +22,7 @@
         "shortDescription": "Track wellness and workouts",
         "longDescription": "Connect your Otto account to compare sleep and activity over time, find journal entries and review check-ups. With additional consent you can create workouts and journal entries, or edit and delete individual records. Otto summarizes your records and cannot diagnose medical conditions.",
         "developerName": "Dario Varotto",
-        "category": "Health & Fitness",
+        "category": "Productivity",
         "capabilities": [
           "Review wellness trends",
           "Find journal entries",
@@ -46,21 +46,21 @@
           "positive": [
             {
               "description": "Sleep trends",
-              "prompt": "How has my sleep changed over the last month?",
+              "prompt": "Summarize my recorded sleep from July 16 through August 11, 2026. How many nights have data?",
               "tools_triggered": "get_wellbeing_trends",
-              "expected_behavior": "Compare recorded sleep across the month and flag missing nights."
+              "expected_behavior": "Count 14 recorded nights. Exclude missing nights from the average."
             },
             {
               "description": "Running comparison",
-              "prompt": "Compare my running activity this week with last week.",
+              "prompt": "How many runs did I record from July 16 through August 11, 2026, and how long did I run in total?",
               "tools_triggered": "list_activities",
-              "expected_behavior": "Compare run counts and total durations over the two periods."
+              "expected_behavior": "Report two runs totaling 82 minutes."
             },
             {
               "description": "Journal search",
-              "prompt": "Find my journal notes mentioning hiking.",
+              "prompt": "Find my journal notes containing the word “hike” from July 16 through August 11, 2026.",
               "tools_triggered": "search_journal",
-              "expected_behavior": "Return dated matches for hiking from my journal."
+              "expected_behavior": "Return the dated journal entry mentioning the weekend hike."
             },
             {
               "description": "Create a workout",
@@ -93,7 +93,7 @@
         "commerce": false
       },
       "publication": {
-        "release_notes": "Initial release. Explore wellness trends, activities and journals, and log workouts with permission."
+        "release_notes": "Updated the category and aligned review prompts with the synthetic account’s recorded dates. No changes to tools or permissions."
       }
     }
   }
