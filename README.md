@@ -4,7 +4,7 @@ Connect your AI assistant to your own wellness and finance records. Each plugin 
 
 | Plugin | What you can ask | Downloads |
 | --- | --- | --- |
-| <img src="plugins/otto/assets/icon.png" width="48" alt=""> **[Otto](plugins/otto)** | Compare runs, explore sleep trends or save a workout with permission. | [OpenAI ZIP](https://github.com/dariosky/ai-plugins/releases/download/otto-v1.0.1/otto-1.0.1.zip) · [Claude ZIP](https://github.com/dariosky/ai-plugins/releases/download/otto-v1.0.1/otto-1.0.1-claude.zip) · [All files](https://github.com/dariosky/ai-plugins/releases/tag/otto-v1.0.1) |
+| <img src="plugins/otto/assets/icon.png" width="48" alt=""> **[Otto](plugins/otto)** | Talk through your week and explore patterns in your sleep, eating habits and energy. | [OpenAI ZIP](https://github.com/dariosky/ai-plugins/releases/download/otto-v1.0.2/otto-1.0.2.zip) · [Claude ZIP](https://github.com/dariosky/ai-plugins/releases/download/otto-v1.0.2/otto-1.0.2-claude.zip) · [All files](https://github.com/dariosky/ai-plugins/releases/tag/otto-v1.0.2) |
 | <img src="plugins/dindi/assets/icon.png" width="48" alt=""> **[Dindi](plugins/dindi)** | Review spending, investments and your share of trip expenses. Read-only. | [OpenAI ZIP](https://github.com/dariosky/ai-plugins/releases/download/dindi-v1.0.0/dindi-1.0.0.zip) · [Claude ZIP](https://github.com/dariosky/ai-plugins/releases/download/dindi-v1.0.0/dindi-1.0.0-claude.zip) · [All files](https://github.com/dariosky/ai-plugins/releases/tag/dindi-v1.0.0) |
 
 ## Install

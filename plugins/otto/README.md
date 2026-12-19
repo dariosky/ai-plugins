@@ -1,6 +1,6 @@
 # Otto
 
-Connect your Otto account to compare sleep and activity over time, find journal entries and review check-ups. With additional consent you can create workouts and journal entries, or edit and delete individual records. Otto summarizes your records and cannot diagnose medical conditions.
+Talk with Otto about how you’ve been feeling and what’s been happening in your day-to-day life. Otto draws on your wellness stats, activities, journal entries, check-ins and check-ups to help you spot patterns in your sleep, eating habits and energy levels. Try asking, “What did I do differently on the days I felt most rested?”
 
 ## Connect
 
