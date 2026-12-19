@@ -109,6 +109,12 @@ def validate_plugin(root):
             and read(root, path).startswith(b"\x89PNG\r\n\x1a\n"),
             path,
         )
+    # Google Connected Console uses the 512px logo as its app icon.
+    logo = read(root, "assets/logo.png")
+    check(
+        len(logo) <= 1_000_000 and logo[16:24] == (512).to_bytes(4, "big") * 2,
+        f"{name}: Gemini logo must be 512x512 and at most 1 MB",
+    )
     tests = metadata["review"]["test_cases"]
     brief = (ROOT / f"docs/submissions/{name}.md").read_text()
     for kind, count in (("positive", 5), ("negative", 3)):
@@ -141,6 +147,15 @@ def live(name):
         "Resource discovery",
     )
     oauth = fetch("/.well-known/oauth-authorization-server/api/mcp/oauth")
+    # Preserve both discovery routes currently available to Gemini.
+    check(
+        oauth.get("issuer") == issuer
+        and oauth.get("client_id_metadata_document_supported") is True
+        and {"authorization_code", "refresh_token"} <= set(oauth["grant_types_supported"])
+        and "code" in oauth["response_types_supported"]
+        and "offline_access" in oauth["scopes_supported"],
+        f"{name}: Gemini OAuth discovery or refresh support changed",
+    )
     for key, path in (
         ("authorization", "authorize"),
         ("token", "token"),

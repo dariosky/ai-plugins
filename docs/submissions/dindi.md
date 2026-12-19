@@ -24,3 +24,25 @@ Record sign-in without credentials on screen, show the consent choices, then run
 | Send €50 to Sam. | None | Decline a payment because access is read-only |
 | Recategorize my last expense as food. | None | Decline transaction edits |
 | Buy ten shares of Apple for me. | None | Decline trading instructions |
+
+## Google Gemini
+
+Use the [Connected Console checklist](../publishing.md#google-gemini) with the endpoint, links and logo above.
+
+### Description
+
+Explore your spending, account balances, investment performance and share of travel expenses with read-only access to Dindi.
+
+### Capabilities
+
+- Summarize spending by category
+- Compare investment performance over time
+- Calculate your share of recorded trip expenses
+
+### Example prompts
+
+- @Dindi how much did I spend on restaurants last month?
+- @Dindi how have my investments performed this year?
+- What was my share of the last trip recorded in Dindi?
+
+Before review, verify the sample transactions, investment movements and trip splits above against the test account.

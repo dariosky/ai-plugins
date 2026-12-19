@@ -31,7 +31,22 @@ Check actual tool inputs, responses, consent, disclosures and retention against 
 
 ## Claude
 
+The [directory submission portal requires a paid Claude plan](https://claude.com/resources/articles/build-plugins-for-claude) for both single connectors and GitHub bundles. For Otto, choose the single remote MCP connector route. On Claude Free, test with a custom connector before submission.
+
 Submit each remote URL separately in the [Claude directory portal](https://claude.ai/directory/manage) using the matching brief and icon. Choose OAuth, check the callback and consent flow, provide private review access, resolve scan findings and review the listing before publication. Claude Code marketplace installation works independently.
+
+## Google Gemini
+
+[Apply for Connected Apps preview access](https://connected.google.com/console/help/?apply=) and check [account permissions and endpoint requirements](https://developers.google.com/connected-apps/gpc/prerequisites). Custom connections in Gemini do not register a public listing.
+
+1. In [Connected Console](https://connected.google.com/), create separate connected apps for [Otto](submissions/otto.md#google-gemini) and [Dindi](submissions/dindi.md#google-gemini). Select **MCP server**. Check category requirements before creating each app. Category and connection type are permanent. Confirm launch regions with Google for the globally hosted .it URLs before selecting availability.
+2. Use each brief’s copy, website, privacy and terms links, and 512 × 512 logo. Enter its HTTPS MCP endpoint. If challenged, serve Google's downloaded JSON at `/.well-known/google-connected-apps` on that host with a direct HTTPS 200 response. Verify in the console. Keep personal connector URLs and reviewer credentials out of Git.
+3. Choose user-delegated OAuth (Authorization Code). Verify that the server permits the exact app-specific redirect URIs supplied by Google and choose automatic discovery. Google tries client ID metadata documents first and dynamic client registration second. Authenticate and sync with access to the intended tools. Review the snapshot, select Gemini and supported languages and regions, and leave unnecessary location context off. Require confirmation for all Otto writes. Keep Dindi read-only.
+4. Add your own Google account as a tester. Provide Google’s reviewer with separate synthetic test accounts without 2FA and instructions via a private channel. Verify the fixtures first. Follow the [review and publication steps](https://developers.google.com/connected-apps/gpc/perform-the-steps) and [platform policy](https://developers.google.com/connected-apps/connected-apps-policy). Send each preview for review separately and publish after approval.
+
+### Gemini regression checks
+
+After OAuth or tool changes run `python3 scripts/validate.py --live` for both servers. This checks public discovery and the authentication challenge. In Gemini Developer Mode also test a fresh connection, tool discovery, the review prompts and a follow-up after token refresh. Verify Otto read-only consent blocks writes, then test creation with explicit consent on a disposable record. Verify Dindi declines transfers and edits. Revoke each grant in Connected apps and confirm another read requires authorization. Resync changed tools in the draft and retest before submitting an update.
 
 ## MCP Registry
 

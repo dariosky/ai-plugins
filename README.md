@@ -27,9 +27,11 @@ codex plugin add dindi@dariosky
 /plugin install dindi@dariosky
 ```
 
-### ChatGPT, Claude and other MCP clients
+### ChatGPT, Claude, Gemini and other MCP clients
 
 Where your client supports custom remote MCP connections, choose Streamable HTTP and OAuth. Use the URL below, then follow the sign-in prompt. Availability depends on your plan and workspace settings.
+
+In [Gemini on the web](https://gemini.google.com/), open **Customize → Connectors** and add a custom app using its server URL. Connect each app separately. Check [Google’s availability and setup instructions](https://support.google.com/gemini/answer/17209137) if the option is missing. Both apps currently use manual setup in Gemini.
 
 | Service | Server | Access |
 | --- | --- | --- |
@@ -40,6 +42,8 @@ Tool results are shared with the AI client you authorize. Review its privacy set
 
 ## Directory availability
 
-This GitHub marketplace is independently distributed. Official OpenAI, Claude and MCP Registry listings are pending submission. The OpenAI ZIPs are developer upload packages.
+Otto 1.0.4 has been submitted for ChatGPT review. Other directory submissions are pending. The OpenAI ZIPs are developer upload packages.
+
+You can use Otto in Claude today. Open [Connectors](https://claude.ai/settings/connectors), choose **Add custom connector**, paste `https://otto.dariosky.it/mcp` and connect your Otto account. [Claude Free supports one custom connector](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp).
 
 [Support](docs/support.md) · [Publishing](docs/publishing.md) · [Add a plugin](docs/adding-a-plugin.md) · [MIT license and artwork terms](LICENSE)
