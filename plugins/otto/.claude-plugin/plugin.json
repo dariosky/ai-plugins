@@ -1,0 +1,17 @@
+{
+  "name": "otto",
+  "version": "1.0.0",
+  "description": "Explore wellness trends, activities and journals, and log workouts with permission.",
+  "author": {
+    "name": "Dario Varotto",
+    "url": "https://github.com/dariosky"
+  },
+  "homepage": "https://otto.dariosky.it",
+  "repository": "https://github.com/dariosky/ai-plugins",
+  "license": "MIT",
+  "keywords": [
+    "wellness",
+    "fitness",
+    "workouts"
+  ]
+}

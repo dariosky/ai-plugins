@@ -1,0 +1,32 @@
+{
+  "name": "dariosky",
+  "interface": {
+    "displayName": "Dariosky"
+  },
+  "plugins": [
+    {
+      "name": "otto",
+      "source": {
+        "source": "local",
+        "path": "./plugins/otto"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Health & Fitness"
+    },
+    {
+      "name": "dindi",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dindi"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Finance"
+    }
+  ]
+}

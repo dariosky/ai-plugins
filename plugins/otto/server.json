@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dariosky/otto",
+  "title": "Otto",
+  "description": "Explore wellness trends, activities and journals, and log workouts with permission.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/dariosky/ai-plugins",
+    "source": "github",
+    "subfolder": "plugins/otto"
+  },
+  "websiteUrl": "https://otto.dariosky.it",
+  "icons": [
+    {
+      "src": "https://otto.dariosky.it/web-app-manifest-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://otto.dariosky.it/mcp"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "dariosky",
+  "owner": {
+    "name": "Dario Varotto"
+  },
+  "plugins": [
+    {
+      "name": "otto",
+      "source": "./plugins/otto",
+      "description": "Explore wellness trends, activities and journals, and log workouts with permission."
+    },
+    {
+      "name": "dindi",
+      "source": "./plugins/dindi",
+      "description": "Review spending, balances, investments and shared trip expenses with read-only access."
+    }
+  ],
+  "metadata": {
+    "description": "Connect Otto and Dindi to Claude for wellness and personal finance."
+  }
+}

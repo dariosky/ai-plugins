@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "otto": {
+      "type": "streamable-http",
+      "url": "https://otto.dariosky.it/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://otto.dariosky.it/api/mcp/oauth/authorize",
+            "tokenUrl": "https://otto.dariosky.it/api/mcp/oauth/token",
+            "registrationUrl": "https://otto.dariosky.it/api/mcp/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}

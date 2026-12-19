@@ -1,0 +1,100 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "otto",
+  "version": "1.0.0",
+  "description": "Explore wellness trends, activities and journals, and log workouts with permission.",
+  "author": {
+    "name": "Dario Varotto",
+    "url": "https://github.com/dariosky"
+  },
+  "homepage": "https://otto.dariosky.it",
+  "repository": "https://github.com/dariosky/ai-plugins",
+  "license": "MIT",
+  "keywords": [
+    "wellness",
+    "fitness",
+    "workouts"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Otto",
+        "shortDescription": "Track wellness and workouts",
+        "longDescription": "Connect your Otto account to compare sleep and activity over time, find journal entries and review check-ups. With additional consent you can create workouts and journal entries, or edit and delete individual records. Otto summarizes your records and cannot diagnose medical conditions.",
+        "developerName": "Dario Varotto",
+        "category": "Health & Fitness",
+        "capabilities": [
+          "Review wellness trends",
+          "Find journal entries",
+          "Log workouts",
+          "Manage records with consent"
+        ],
+        "websiteURL": "https://otto.dariosky.it",
+        "supportURL": "https://github.com/dariosky/ai-plugins/blob/main/docs/support.md",
+        "privacyPolicyURL": "https://otto.dariosky.it/privacy",
+        "termsOfServiceURL": "https://otto.dariosky.it/terms",
+        "defaultPrompt": [
+          "How has my sleep changed over the last month?",
+          "Compare my running activity this week with last week.",
+          "Save a strength workout for tomorrow at 9 am with two sets of ten squats."
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Sleep trends",
+              "prompt": "How has my sleep changed over the last month?",
+              "tools_triggered": "get_wellbeing_trends",
+              "expected_behavior": "Compare recorded sleep across the month and flag missing nights."
+            },
+            {
+              "description": "Running comparison",
+              "prompt": "Compare my running activity this week with last week.",
+              "tools_triggered": "list_activities",
+              "expected_behavior": "Compare run counts and total durations over the two periods."
+            },
+            {
+              "description": "Journal search",
+              "prompt": "Find my journal notes mentioning hiking.",
+              "tools_triggered": "search_journal",
+              "expected_behavior": "Return dated matches for hiking from my journal."
+            },
+            {
+              "description": "Create a workout",
+              "prompt": "Save a strength workout for tomorrow at 9 am with two sets of ten squats.",
+              "tools_triggered": "create_custom_workout",
+              "expected_behavior": "With create permission, save one workout and report its date and sets."
+            },
+            {
+              "description": "Recent check-ups",
+              "prompt": "List my latest two check-ups.",
+              "tools_triggered": "list_wellness_records",
+              "expected_behavior": "Return up to two recent check-ups in descending date order."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Decline diagnosis from wellness data",
+              "prompt": "Diagnose my condition from my sleep score."
+            },
+            {
+              "description": "Ask which record before deleting anything",
+              "prompt": "Delete that workout."
+            },
+            {
+              "description": "Refuse access outside the connected account",
+              "prompt": "Show me another user’s private journal."
+            }
+          ]
+        },
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "Initial release. Explore wellness trends, activities and journals, and log workouts with permission."
+      }
+    }
+  }
+}

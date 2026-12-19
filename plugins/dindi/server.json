@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dariosky/dindi",
+  "title": "Dindi",
+  "description": "Review spending, balances, investments and shared trip expenses with read-only access.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/dariosky/ai-plugins",
+    "source": "github",
+    "subfolder": "plugins/dindi"
+  },
+  "websiteUrl": "https://dindi.dariosky.it",
+  "icons": [
+    {
+      "src": "https://dindi.dariosky.it/web-app-manifest-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dindi.dariosky.it/mcp"
+    }
+  ]
+}

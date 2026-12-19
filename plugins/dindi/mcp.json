@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "dindi": {
+      "type": "streamable-http",
+      "url": "https://dindi.dariosky.it/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://dindi.dariosky.it/api/mcp/oauth/authorize",
+            "tokenUrl": "https://dindi.dariosky.it/api/mcp/oauth/token",
+            "registrationUrl": "https://dindi.dariosky.it/api/mcp/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}
